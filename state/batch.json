@@ -2402,6 +2402,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "pRK4kSok8Qk",
       "scheduled_for": "2026-12-13T01:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-13",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Forest Wind",
+      "title": "Forest Wind | 1 Hour of Calm Classical Music for Reading & Unwinding \u00b7 View of Cotopaxi",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-13/0-60min-forest-wind",
+      "painting": 76571,
+      "painting_credit": "Artwork: \"View of Cotopaxi\" by Frederic Edwin Church (1857). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/76571",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "Jvb3J0LZBMM",
+      "scheduled_for": "2026-12-13T13:00:00+00:00"
     }
   ]
 }
