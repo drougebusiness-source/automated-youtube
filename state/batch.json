@@ -2486,6 +2486,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "GPtCilbCzRg",
       "scheduled_for": "2026-12-15T01:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-15",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Morning Light",
+      "title": "Morning Light | 1 Hour of Calm Classical Music for a Calm Morning \u00b7 The Song of the Lark",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-15/0-60min-morning-light",
+      "painting": 94841,
+      "painting_credit": "Artwork: \"The Song of the Lark\" by Jules Breton (1884). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/94841",
+      "thumbnail_variant": "B-detail",
+      "video_id": "zFbzug35dTo",
+      "scheduled_for": "2026-12-15T13:00:00+00:00"
     }
   ]
 }
