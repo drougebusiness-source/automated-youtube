@@ -2528,6 +2528,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "ghtvJKHPuwo",
       "scheduled_for": "2026-12-16T01:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-16",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Schubert",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-16/0-60min-rainy-study",
+      "painting": 30361,
+      "painting_credit": "Artwork: \"Entrance to the Port of Honfleur\" by Johan Barthold Jongkind (1863\u201364). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/30361",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "sI3-KQIxkq4",
+      "scheduled_for": "2026-12-16T13:00:00+00:00"
     }
   ]
 }
