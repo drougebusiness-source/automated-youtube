@@ -2388,6 +2388,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "yH-CgPYj-ts",
       "scheduled_for": "2026-12-12T18:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-12",
+      "slot": 2,
+      "publish_at": "20:00",
+      "minutes": 180,
+      "theme": "Deep Sleep",
+      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 The Bedroom (Gogh) \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-12/2-180min-deep-sleep",
+      "painting": 28560,
+      "painting_credit": "Artwork: \"The Bedroom\" by Vincent van Gogh (1889). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/28560",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "pRK4kSok8Qk",
+      "scheduled_for": "2026-12-13T01:00:00+00:00"
     }
   ]
 }
