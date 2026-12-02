@@ -2542,6 +2542,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "sI3-KQIxkq4",
       "scheduled_for": "2026-12-16T13:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-16",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Morning Light",
+      "title": "Morning Light | 2 Hours of Calm Classical Music for a Calm Morning \u00b7 Stacks of Wheat (Monet)",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-16/1-120min-morning-light",
+      "painting": 64818,
+      "painting_credit": "Artwork: \"Stacks of Wheat (End of Summer)\" by Claude Monet (1890\u201391). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/64818",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "k5XZHDPXT_o",
+      "scheduled_for": "2026-12-16T18:00:00+00:00"
     }
   ]
 }
