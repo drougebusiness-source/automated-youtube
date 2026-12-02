@@ -2444,6 +2444,20 @@
       "thumbnail_variant": "B-detail",
       "video_id": "WDCWaZ_cCfs",
       "scheduled_for": "2026-12-14T01:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-14",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Coming Squall",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-14/0-60min-rainy-study",
+      "painting": 185185,
+      "painting_credit": "Artwork: \"Coming Squall (Nahant Beach with a Summer Shower)\" by Thomas Doughty (1835). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/185185",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "dXpKGUU8Rxo",
+      "scheduled_for": "2026-12-14T13:00:00+00:00"
     }
   ]
 }
