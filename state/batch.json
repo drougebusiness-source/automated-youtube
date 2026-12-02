@@ -2320,6 +2320,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "UXaweUYJQoQ",
       "scheduled_for": "2026-12-10T18:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-11",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Morning Light",
+      "title": "Morning Light | 1 Hour of Calm Classical Music for a Calm Morning \u00b7 A Sunday on La Grande Jatte \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-11/0-60min-morning-light",
+      "painting": 27992,
+      "painting_credit": "Artwork: \"A Sunday on La Grande Jatte \u2014 1884\" by Georges Seurat (1884\u201386, border added 1888\u201389). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/27992",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "YyvvzxjBjgU",
+      "scheduled_for": "2026-12-11T13:00:00+00:00"
     }
   ]
 }
