@@ -2458,6 +2458,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "dXpKGUU8Rxo",
       "scheduled_for": "2026-12-14T13:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-14",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Forest Wind",
+      "title": "Forest Wind | 2 Hours of Calm Classical Music for Reading & Unwinding \u00b7 Landscape at Chailly",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-14/1-120min-forest-wind",
+      "painting": 44017,
+      "painting_credit": "Artwork: \"Landscape at Chailly\" by Fr\u00e9d\u00e9ric Bazille (1865). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/44017",
+      "thumbnail_variant": "B-detail",
+      "video_id": "JwF5WcHPsg8",
+      "scheduled_for": "2026-12-14T18:00:00+00:00"
     }
   ]
 }
