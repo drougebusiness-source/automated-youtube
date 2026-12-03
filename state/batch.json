@@ -2350,18 +2350,6 @@
       "scheduled_for": "2026-12-11T18:00:00+00:00"
     },
     {
-      "publish_date": "2026-12-11",
-      "slot": 2,
-      "publish_at": "20:00",
-      "minutes": 180,
-      "theme": "Deep Sleep",
-      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Violet and Silver (Whistler) \u00b7 2",
-      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-11/2-180min-deep-sleep",
-      "painting": 84088,
-      "painting_credit": "Artwork: \"Violet and Silver\u2014The Deep Sea\" by James McNeill Whistler (1893). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/84088",
-      "thumbnail_variant": "A-gallery"
-    },
-    {
       "publish_date": "2026-12-12",
       "slot": 0,
       "publish_at": "08:00",
@@ -2612,6 +2600,18 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "j68WTMa9GBE",
       "scheduled_for": "2026-12-18T01:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-11",
+      "slot": 2,
+      "publish_at": "20:00",
+      "minutes": 180,
+      "theme": "Deep Sleep",
+      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Violet and Silver (Whistler) \u00b7 3",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-11/2-180min-deep-sleep",
+      "painting": 84088,
+      "painting_credit": "Artwork: \"Violet and Silver\u2014The Deep Sea\" by James McNeill Whistler (1893). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/84088",
+      "thumbnail_variant": "A-gallery"
     }
   ]
 }
