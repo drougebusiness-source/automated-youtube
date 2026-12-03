@@ -3,7 +3,7 @@
   07:00 pov     - relatable hook          -> the day's Rainy Study video (else the 1-hour one)
   12:00 story   - the painting's story    -> the day's 1-hour video
   16:00 moment  - a piece's high point    -> the day's 2-hour video
-  21:00 sleep   - wind-down before bed    -> the day's Deep Sleep video (else the 1-hour one)
+  21:00 moment  - a second high point     -> the day's Deep Sleep video (else the 1-hour one)
 
 Paintings and passages differ from each other and from the day's long videos. Painting facts
 come only from the Art Institute of Chicago's catalogue (CC0).
@@ -29,7 +29,8 @@ from .visuals import length_label
 
 log = logging.getLogger(__name__)
 
-SLOTS = [("pov", "07:00"), ("story", "12:00"), ("moment", "16:00"), ("sleep", "21:00")]
+SLOTS = [("pov", "07:00"), ("story", "12:00"), ("moment", "16:00"), ("moment", "21:00")]
+NIGHT = "21:00"  # the 9 PM Short keeps pointing to the day's Deep Sleep video (R-0006)
 HOOKS = {
     "Rainy Study": ["POV: it's raining and you still have to study", "POV: 2 AM, one more chapter to go",
                     "POV: library window, rain outside, deadline tomorrow", "POV: rainy Sunday, notes everywhere",
@@ -249,7 +250,7 @@ def run_shorts(cfg: Config, start: date, days: int, upload: bool = True, stop_at
             if stop_at_limit and upload and not can_upload:
                 save(cfg, data)
                 return ok
-            link = _link_for(kind, longs)
+            link = _link_for("sleep" if hhmm == NIGHT else kind, longs)
             folder = cfg.output_dir / "shorts" / pd / f"{slot}-{kind}"
             log.info("[short] %s %s %s -> %s", pd, hhmm, kind, link["theme"])
             try:

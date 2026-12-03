@@ -1,6 +1,6 @@
 name: Shorts
 
-# Makes 4 Shorts a day (7 AM POV, 12 PM painting story, 4 PM musical moment, 9 PM sleep), each
+# Makes 4 Shorts a day (7 AM POV, 12 PM painting story, 4 PM musical moment, 9 PM second moment), each
 # linked to one of that day's long videos, uploads them and schedules them. If YouTube's upload
 # limit stops it, it continues by itself the next morning.
 on:

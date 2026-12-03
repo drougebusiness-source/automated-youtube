@@ -301,3 +301,12 @@ def test_batch_reuses_a_video_already_on_the_channel(tmp_path, monkeypatch):
     assert item["video_id"] == "abc"
     other = dict(item, title="Different", video_id=None)
     assert batch._already_on_channel(cfg, None, other) is None
+
+
+def test_night_short_is_a_moment_linking_deep_sleep():
+    from ytauto.shorts_batch import NIGHT, SLOTS, _link_for
+    assert SLOTS[3] == ("moment", NIGHT)
+    assert "sleep" not in [k for k, _ in SLOTS]
+    longs = [{"slot": 0, "minutes": 120, "theme": "Rainy Study", "video_id": "two"},
+             {"slot": 1, "minutes": 180, "theme": "Deep Sleep", "video_id": "three"}]
+    assert _link_for("sleep", longs)["video_id"] == "three"
