@@ -2738,6 +2738,32 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "l1e7HCz6FFc",
       "scheduled_for": "2026-12-21T01:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-21",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Forest Wind",
+      "title": "Forest Wind | 1 Hour of Calm Classical Music for Reading & Unwinding \u00b7 The Watermill with the Great\u2026 \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-21/0-60min-forest-wind",
+      "painting": 869,
+      "painting_credit": "Artwork: \"The Watermill with the Great Red Roof\" by Meindert Hobbema (c. 1665). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/869",
+      "thumbnail_variant": "A-gallery"
+    },
+    {
+      "publish_date": "2026-12-21",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 2 Hours of Calm Classical Piano for Studying & Focus \u00b7 Coming Squall (Doughty)",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-21/1-120min-rainy-study",
+      "painting": 185185,
+      "painting_credit": "Artwork: \"Coming Squall (Nahant Beach with a Summer Shower)\" by Thomas Doughty (1835). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/185185",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "DWVwUqIiFXg",
+      "scheduled_for": "2026-12-21T18:00:00+00:00"
     }
   ]
 }
