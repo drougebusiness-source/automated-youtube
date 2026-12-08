@@ -2698,6 +2698,32 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "FkVzkCMLFRg",
       "scheduled_for": "2026-12-20T01:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-20",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Arrival of the Normandy Train\u2026 \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-20/0-60min-rainy-study",
+      "painting": 16571,
+      "painting_credit": "Artwork: \"Arrival of the Normandy Train, Gare Saint-Lazare\" by Claude Monet (1877). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/16571",
+      "thumbnail_variant": "B-detail"
+    },
+    {
+      "publish_date": "2026-12-20",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Morning Light",
+      "title": "Morning Light | 2 Hours of Calm Classical Music for a Calm Morning \u00b7 Water Lily Pond (Monet)",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-20/1-120min-morning-light",
+      "painting": 87088,
+      "painting_credit": "Artwork: \"Water Lily Pond\" by Claude Monet (1900). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/87088",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "qi7Bqr9mcRM",
+      "scheduled_for": "2026-12-20T18:00:00+00:00"
     }
   ]
 }
