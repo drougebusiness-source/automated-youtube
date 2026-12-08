@@ -2806,6 +2806,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "j5yeHA3OQGc",
       "scheduled_for": "2026-12-22T18:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-22",
+      "slot": 2,
+      "publish_at": "20:00",
+      "minutes": 180,
+      "theme": "Deep Sleep",
+      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Trouville (Whistler) \u00b7 3",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-22/2-180min-deep-sleep",
+      "painting": 81572,
+      "painting_credit": "Artwork: \"Trouville (Grey and Green, the Silver Sea)\" by James McNeill Whistler (1865). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/81572",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "2vtKbPC8AlQ",
+      "scheduled_for": "2026-12-23T01:00:00+00:00"
     }
   ]
 }
