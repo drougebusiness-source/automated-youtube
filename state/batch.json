@@ -2724,6 +2724,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "qi7Bqr9mcRM",
       "scheduled_for": "2026-12-20T18:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-20",
+      "slot": 2,
+      "publish_at": "20:00",
+      "minutes": 180,
+      "theme": "Deep Sleep",
+      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Nocturne (Whistler) \u00b7 4",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-20/2-180min-deep-sleep",
+      "painting": 56905,
+      "painting_credit": "Artwork: \"Nocturne: Blue and Gold\u2014Southampton Water\" by James McNeill Whistler (1872). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/56905",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "l1e7HCz6FFc",
+      "scheduled_for": "2026-12-21T01:00:00+00:00"
     }
   ]
 }
