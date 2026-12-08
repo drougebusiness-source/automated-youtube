@@ -2792,6 +2792,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "q4gw69rhIUs",
       "scheduled_for": "2026-12-22T13:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-22",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Forest Wind",
+      "title": "Forest Wind | 2 Hours of Calm Classical Music for Reading & Unwinding \u00b7 Souvenir of the Environs\u2026",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-22/1-120min-forest-wind",
+      "painting": 59002,
+      "painting_credit": "Artwork: \"Souvenir of the Environs of Lake Nemi\" by Jean Baptiste Camille Corot (1865). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/59002",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "j5yeHA3OQGc",
+      "scheduled_for": "2026-12-22T18:00:00+00:00"
     }
   ]
 }
