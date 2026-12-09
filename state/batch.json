@@ -2874,6 +2874,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "LUuZ9JazfZo",
       "scheduled_for": "2026-12-24T13:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-24",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Morning Light",
+      "title": "Morning Light | 2 Hours of Calm Classical Music for a Calm Morning \u00b7 A Turn in the Road (Sisley)",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-24/1-120min-morning-light",
+      "painting": 96559,
+      "painting_credit": "Artwork: \"A Turn in the Road\" by Alfred Sisley (1873). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/96559",
+      "thumbnail_variant": "B-detail",
+      "video_id": "sB_1xCYO1P8",
+      "scheduled_for": "2026-12-24T18:00:00+00:00"
     }
   ]
 }
