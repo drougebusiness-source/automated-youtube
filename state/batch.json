@@ -2826,18 +2826,6 @@
       "scheduled_for": "2026-12-23T18:00:00+00:00"
     },
     {
-      "publish_date": "2026-12-23",
-      "slot": 2,
-      "publish_at": "20:00",
-      "minutes": 180,
-      "theme": "Deep Sleep",
-      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Violet and Silver (Whistler) \u00b7 2",
-      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-23/2-180min-deep-sleep",
-      "painting": 84088,
-      "painting_credit": "Artwork: \"Violet and Silver\u2014The Deep Sea\" by James McNeill Whistler (1893). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/84088",
-      "thumbnail_variant": "B-detail"
-    },
-    {
       "publish_date": "2026-12-24",
       "slot": 0,
       "publish_at": "08:00",
@@ -2906,6 +2894,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "DTz3iKPbwT8",
       "scheduled_for": "2026-12-21T13:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-23",
+      "slot": 2,
+      "publish_at": "20:00",
+      "minutes": 180,
+      "theme": "Deep Sleep",
+      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Moonrise (Inness) \u00b7 4",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-23/2-180min-deep-sleep",
+      "painting": 64754,
+      "painting_credit": "Artwork: \"Moonrise\" by George Inness (1891). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/64754",
+      "thumbnail_variant": "B-detail",
+      "video_id": "uM3urhlMdZs",
+      "scheduled_for": "2026-12-24T01:00:00+00:00"
     }
   ]
 }
