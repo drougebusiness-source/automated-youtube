@@ -2589,14 +2589,40 @@
     },
     {
       "kind": "pov",
-      "painting": 20684,
-      "track": "Nocturne Op. 15 no. 1 In F major.mp3",
+      "painting": 30361,
+      "track": "Prelude Op. 28 no. 15.mp3",
       "links_to": "52iTGPmJTq0",
       "theme": "Rainy Study",
-      "title": "POV: it's raining and you still have to study | Chopin (Paris Street; Rainy Day) #shorts",
+      "title": "POV: it's raining and you still have to study |  (Entrance to the Port of Honfleur, 1863\u201364) #shorts",
       "publish_date": "2026-12-25",
       "slot": 0,
-      "publish_at": "07:00"
+      "publish_at": "07:00",
+      "video_id": "GtYLGVOeN3s",
+      "scheduled_for": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "kind": "story",
+      "painting": 81546,
+      "track": "Borodin_InTheSteppesOfCentralAsia/AlexanderBorodin-InTheSteppesOfCentralAsia.mp3",
+      "links_to": "FdBDy6fear0",
+      "theme": "Forest Wind",
+      "title": "The Petite Creuse River by Claude Monet, with Borodin #shorts",
+      "publish_date": "2026-12-25",
+      "slot": 1,
+      "publish_at": "12:00",
+      "video_id": "zgNu4kxbh9o",
+      "scheduled_for": "2026-12-25T17:00:00+00:00"
+    },
+    {
+      "kind": "moment",
+      "painting": 185185,
+      "track": "Nocturne Op. 27 no. 1 in C sharp minor.mp3",
+      "links_to": "52iTGPmJTq0",
+      "theme": "Rainy Study",
+      "title": "Chopin \u2013 Nocturne in C-sharp minor, Op.  (Coming Squall (Nahant Beach with a Summer Shower)) #shorts",
+      "publish_date": "2026-12-25",
+      "slot": 2,
+      "publish_at": "16:00"
     }
   ]
 }
