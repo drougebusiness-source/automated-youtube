@@ -3158,6 +3158,44 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "hiXxMLE6SiY",
       "scheduled_for": "2026-12-31T01:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-31",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Morning Light",
+      "title": "Morning Light | 1 Hour of Calm Classical Music for a Calm Morning \u00b7 The Song of the Lark (Breton) \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-31/0-60min-morning-light",
+      "painting": 94841,
+      "painting_credit": "Artwork: \"The Song of the Lark\" by Jules Breton (1884). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/94841",
+      "thumbnail_variant": "A-gallery"
+    },
+    {
+      "publish_date": "2026-12-31",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 2 Hours of Calm Classical Piano for Studying & Focus \u00b7 Arrival of the Normandy Train\u2026 \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-31/1-120min-rainy-study",
+      "painting": 16571,
+      "painting_credit": "Artwork: \"Arrival of the Normandy Train, Gare Saint-Lazare\" by Claude Monet (1877). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/16571",
+      "thumbnail_variant": "A-gallery"
+    },
+    {
+      "publish_date": "2026-12-31",
+      "slot": 2,
+      "publish_at": "20:00",
+      "minutes": 180,
+      "theme": "Deep Sleep",
+      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Nocturne (Whistler) \u00b7 6",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-31/2-180min-deep-sleep",
+      "painting": 56905,
+      "painting_credit": "Artwork: \"Nocturne: Blue and Gold\u2014Southampton Water\" by James McNeill Whistler (1872). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/56905",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "Yla6BQtwLUc",
+      "scheduled_for": "2027-01-01T01:00:00+00:00"
     }
   ]
 }
