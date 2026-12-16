@@ -3050,18 +3050,6 @@
       "scheduled_for": "2026-12-28T18:00:00+00:00"
     },
     {
-      "publish_date": "2026-12-26",
-      "slot": 0,
-      "publish_at": "08:00",
-      "minutes": 60,
-      "theme": "Rainy Study",
-      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Entrance to the Port of Honfleur \u00b7 2",
-      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-26/0-60min-rainy-study",
-      "painting": 30361,
-      "painting_credit": "Artwork: \"Entrance to the Port of Honfleur\" by Johan Barthold Jongkind (1863\u201364). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/30361",
-      "thumbnail_variant": "A-gallery"
-    },
-    {
       "publish_date": "2026-12-28",
       "slot": 2,
       "publish_at": "20:00",
@@ -3084,6 +3072,20 @@
       "painting": 44017,
       "painting_credit": "Artwork: \"Landscape at Chailly\" by Fr\u00e9d\u00e9ric Bazille (1865). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/44017",
       "thumbnail_variant": "A-gallery"
+    },
+    {
+      "publish_date": "2026-12-26",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Paris Street; Rainy Day \u00b7 3",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-26/0-60min-rainy-study",
+      "painting": 20684,
+      "painting_credit": "Artwork: \"Paris Street; Rainy Day\" by Gustave Caillebotte (1877). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/20684",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "XEmjVfOojN0",
+      "scheduled_for": "2026-12-26T13:00:00+00:00"
     }
   ]
 }
