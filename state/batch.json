@@ -3118,6 +3118,32 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "qYJ3K7I18Uo",
       "scheduled_for": "2026-12-30T01:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-30",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Waterloo Bridge, Sunlight Effect \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-30/0-60min-rainy-study",
+      "painting": 20701,
+      "painting_credit": "Artwork: \"Waterloo Bridge, Sunlight Effect\" by Claude Monet (1903). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/20701",
+      "thumbnail_variant": "B-detail"
+    },
+    {
+      "publish_date": "2026-12-30",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Forest Wind",
+      "title": "Forest Wind | 2 Hours of Calm Classical Music for Reading & Unwinding",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-30/1-120min-forest-wind",
+      "painting": 60755,
+      "painting_credit": "Artwork: \"Landscape with the Ruins of the Castle of Egmond\" by Jacob van Ruisdael (1650\u201355). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/60755",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "7jkRHVSxXM8",
+      "scheduled_for": "2026-12-30T18:00:00+00:00"
     }
   ]
 }
