@@ -2953,18 +2953,6 @@
     },
     {
       "publish_date": "2026-12-26",
-      "slot": 0,
-      "publish_at": "08:00",
-      "minutes": 60,
-      "theme": "Rainy Study",
-      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Arrival of the Normandy Train\u2026 \u00b7 2",
-      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-26/0-60min-rainy-study",
-      "painting": 16571,
-      "painting_credit": "Artwork: \"Arrival of the Normandy Train, Gare Saint-Lazare\" by Claude Monet (1877). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/16571",
-      "thumbnail_variant": "A-gallery"
-    },
-    {
-      "publish_date": "2026-12-26",
       "slot": 1,
       "publish_at": "13:00",
       "minutes": 120,
@@ -3062,16 +3050,40 @@
       "scheduled_for": "2026-12-28T18:00:00+00:00"
     },
     {
+      "publish_date": "2026-12-26",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Entrance to the Port of Honfleur \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-26/0-60min-rainy-study",
+      "painting": 30361,
+      "painting_credit": "Artwork: \"Entrance to the Port of Honfleur\" by Johan Barthold Jongkind (1863\u201364). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/30361",
+      "thumbnail_variant": "A-gallery"
+    },
+    {
       "publish_date": "2026-12-28",
       "slot": 2,
       "publish_at": "20:00",
       "minutes": 180,
       "theme": "Deep Sleep",
-      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Trouville (Whistler) \u00b7 4",
+      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Violet and Silver (Whistler) \u00b7 2",
       "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-28/2-180min-deep-sleep",
-      "painting": 81572,
-      "painting_credit": "Artwork: \"Trouville (Grey and Green, the Silver Sea)\" by James McNeill Whistler (1865). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/81572",
+      "painting": 84088,
+      "painting_credit": "Artwork: \"Violet and Silver\u2014The Deep Sea\" by James McNeill Whistler (1893). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/84088",
       "thumbnail_variant": "B-detail"
+    },
+    {
+      "publish_date": "2026-12-29",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Forest Wind",
+      "title": "Forest Wind | 1 Hour of Calm Classical Music for Reading & Unwinding \u00b7 Landscape at Chailly",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-29/0-60min-forest-wind",
+      "painting": 44017,
+      "painting_credit": "Artwork: \"Landscape at Chailly\" by Fr\u00e9d\u00e9ric Bazille (1865). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/44017",
+      "thumbnail_variant": "A-gallery"
     }
   ]
 }
