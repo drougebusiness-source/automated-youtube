@@ -3191,11 +3191,13 @@
       "publish_at": "08:00",
       "minutes": 60,
       "theme": "Rainy Study",
-      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Coming Squall (Doughty) \u00b7 Chopin",
+      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Approaching Storm (Boudin) \u00b7 3",
       "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-30/0-60min-rainy-study",
-      "painting": 185185,
-      "painting_credit": "Artwork: \"Coming Squall (Nahant Beach with a Summer Shower)\" by Thomas Doughty (1835). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/185185",
-      "thumbnail_variant": "B-detail"
+      "painting": 27764,
+      "painting_credit": "Artwork: \"Approaching Storm\" by Eug\u00e8ne Louis Boudin (1864). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/27764",
+      "thumbnail_variant": "B-detail",
+      "video_id": "eSpQ6pSkISQ",
+      "scheduled_for": "2026-12-30T13:00:00+00:00"
     }
   ]
 }
