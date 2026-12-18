@@ -3149,18 +3149,6 @@
     },
     {
       "publish_date": "2026-12-31",
-      "slot": 1,
-      "publish_at": "13:00",
-      "minutes": 120,
-      "theme": "Rainy Study",
-      "title": "Rainy Study | 2 Hours of Calm Classical Piano for Studying & Focus \u00b7 Arrival of the Normandy Train\u2026 \u00b7 2",
-      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-31/1-120min-rainy-study",
-      "painting": 16571,
-      "painting_credit": "Artwork: \"Arrival of the Normandy Train, Gare Saint-Lazare\" by Claude Monet (1877). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/16571",
-      "thumbnail_variant": "A-gallery"
-    },
-    {
-      "publish_date": "2026-12-31",
       "slot": 2,
       "publish_at": "20:00",
       "minutes": 180,
@@ -3200,6 +3188,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "oJN9nsv5V4Q",
       "scheduled_for": "2026-12-31T13:00:00+00:00"
+    },
+    {
+      "publish_date": "2026-12-31",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 2 Hours of Calm Classical Piano for Studying & Focus \u00b7 Entrance to the Port\u2026 \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2026-12-31/1-120min-rainy-study",
+      "painting": 30361,
+      "painting_credit": "Artwork: \"Entrance to the Port of Honfleur\" by Johan Barthold Jongkind (1863\u201364). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/30361",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "oQ-iJnEGc7c",
+      "scheduled_for": "2026-12-31T18:00:00+00:00"
     }
   ]
 }
