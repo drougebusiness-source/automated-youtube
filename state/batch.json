@@ -3216,6 +3216,18 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "MuFDJ0UYAxE",
       "scheduled_for": "2027-01-01T13:00:00+00:00"
+    },
+    {
+      "publish_date": "2027-01-01",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Morning Light",
+      "title": "Morning Light | 2 Hours of Calm Classical Music for a Calm Morning \u00b7 Water Lilies (Monet)",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-01/1-120min-morning-light",
+      "painting": 16568,
+      "painting_credit": "Artwork: \"Water Lilies\" by Claude Monet (1906). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/16568",
+      "thumbnail_variant": "A-gallery"
     }
   ]
 }
