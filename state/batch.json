@@ -3400,6 +3400,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "41cX1PNPMCs",
       "scheduled_for": "2027-01-06T01:00:00+00:00"
+    },
+    {
+      "publish_date": "2027-01-06",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Forest Wind",
+      "title": "Forest Wind | 1 Hour of Calm Classical Music for Reading & Unwinding \u00b7 The Petite Creuse River \u00b7 4",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-06/0-60min-forest-wind",
+      "painting": 81546,
+      "painting_credit": "Artwork: \"The Petite Creuse River\" by Claude Monet (1889). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/81546",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "hWMteJ-Q-oc",
+      "scheduled_for": "2027-01-06T13:00:00+00:00"
     }
   ]
 }
