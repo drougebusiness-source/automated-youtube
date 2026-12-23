@@ -3244,6 +3244,44 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "9Vk0utFN51I",
       "scheduled_for": "2027-01-02T01:00:00+00:00"
+    },
+    {
+      "publish_date": "2027-01-02",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Forest Wind",
+      "title": "Forest Wind | 1 Hour of Calm Classical Music for Reading & Unwinding \u00b7 The Watermill with the Great\u2026 \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-02/0-60min-forest-wind",
+      "painting": 869,
+      "painting_credit": "Artwork: \"The Watermill with the Great Red Roof\" by Meindert Hobbema (c. 1665). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/869",
+      "thumbnail_variant": "A-gallery"
+    },
+    {
+      "publish_date": "2027-01-02",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 2 Hours of Calm Classical Piano for Studying & Focus \u00b7 Charing Cross Bridge, London \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-02/1-120min-rainy-study",
+      "painting": 16544,
+      "painting_credit": "Artwork: \"Charing Cross Bridge, London\" by Claude Monet (1901). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/16544",
+      "thumbnail_variant": "A-gallery"
+    },
+    {
+      "publish_date": "2027-01-02",
+      "slot": 2,
+      "publish_at": "20:00",
+      "minutes": 180,
+      "theme": "Deep Sleep",
+      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Trouville (Whistler) \u00b7 4",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-02/2-180min-deep-sleep",
+      "painting": 81572,
+      "painting_credit": "Artwork: \"Trouville (Grey and Green, the Silver Sea)\" by James McNeill Whistler (1865). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/81572",
+      "thumbnail_variant": "B-detail",
+      "video_id": "jSI7eOGztjM",
+      "scheduled_for": "2027-01-03T01:00:00+00:00"
     }
   ]
 }
