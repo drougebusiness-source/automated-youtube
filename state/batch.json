@@ -3282,6 +3282,56 @@
       "thumbnail_variant": "B-detail",
       "video_id": "jSI7eOGztjM",
       "scheduled_for": "2027-01-03T01:00:00+00:00"
+    },
+    {
+      "publish_date": "2027-01-03",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Waterloo Bridge, Sunlight Effect \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-03/0-60min-rainy-study",
+      "painting": 20701,
+      "painting_credit": "Artwork: \"Waterloo Bridge, Sunlight Effect\" by Claude Monet (1903). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/20701",
+      "thumbnail_variant": "A-gallery"
+    },
+    {
+      "publish_date": "2027-01-03",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Forest Wind",
+      "title": "Forest Wind | 2 Hours of Calm Classical Music for Reading & Unwinding \u00b7 Souvenir of the Environs\u2026 \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-03/1-120min-forest-wind",
+      "painting": 59002,
+      "painting_credit": "Artwork: \"Souvenir of the Environs of Lake Nemi\" by Jean Baptiste Camille Corot (1865). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/59002",
+      "thumbnail_variant": "B-detail"
+    },
+    {
+      "publish_date": "2027-01-03",
+      "slot": 2,
+      "publish_at": "20:00",
+      "minutes": 180,
+      "theme": "Deep Sleep",
+      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Violet and Silver (Whistler) \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-03/2-180min-deep-sleep",
+      "painting": 84088,
+      "painting_credit": "Artwork: \"Violet and Silver\u2014The Deep Sea\" by James McNeill Whistler (1893). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/84088",
+      "thumbnail_variant": "A-gallery"
+    },
+    {
+      "publish_date": "2027-01-04",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Morning Light",
+      "title": "Morning Light | 1 Hour of Calm Classical Music for a Calm Morning \u00b7 Poppy Field (Monet) \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-04/0-60min-morning-light",
+      "painting": 4783,
+      "painting_credit": "Artwork: \"Poppy Field (Giverny)\" by Claude Monet (1890\u201391). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/4783",
+      "thumbnail_variant": "B-detail",
+      "video_id": "EWj0z65zqXk",
+      "scheduled_for": "2027-01-04T13:00:00+00:00"
     }
   ]
 }
