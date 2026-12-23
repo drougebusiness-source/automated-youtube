@@ -3386,6 +3386,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "BUJ220HKGmA",
       "scheduled_for": "2027-01-05T18:00:00+00:00"
+    },
+    {
+      "publish_date": "2027-01-05",
+      "slot": 2,
+      "publish_at": "20:00",
+      "minutes": 180,
+      "theme": "Deep Sleep",
+      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Moonrise (Inness) \u00b7 5",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-05/2-180min-deep-sleep",
+      "painting": 64754,
+      "painting_credit": "Artwork: \"Moonrise\" by George Inness (1891). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/64754",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "41cX1PNPMCs",
+      "scheduled_for": "2027-01-06T01:00:00+00:00"
     }
   ]
 }
