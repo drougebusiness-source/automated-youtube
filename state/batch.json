@@ -3414,6 +3414,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "hWMteJ-Q-oc",
       "scheduled_for": "2027-01-06T13:00:00+00:00"
+    },
+    {
+      "publish_date": "2027-01-06",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 2 Hours of Calm Classical Piano for Studying & Focus \u00b7 Approaching Storm",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-06/1-120min-rainy-study",
+      "painting": 27764,
+      "painting_credit": "Artwork: \"Approaching Storm\" by Eug\u00e8ne Louis Boudin (1864). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/27764",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "SPpcv9mJiHY",
+      "scheduled_for": "2027-01-06T18:00:00+00:00"
     }
   ]
 }
