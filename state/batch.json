@@ -3435,11 +3435,13 @@
       "publish_at": "08:00",
       "minutes": 60,
       "theme": "Forest Wind",
-      "title": "Forest Wind | 1 Hour of Calm Classical Music for Reading & Unwinding \u00b7 Landscape at Chailly",
+      "title": "Forest Wind | 1 Hour of Calm Classical Music for Reading & Unwinding \u00b7 Pond in the Woods (Pe\u00f1a) \u00b7 3",
       "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-02/0-60min-forest-wind",
-      "painting": 44017,
-      "painting_credit": "Artwork: \"Landscape at Chailly\" by Fr\u00e9d\u00e9ric Bazille (1865). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/44017",
-      "thumbnail_variant": "A-gallery"
+      "painting": 95993,
+      "painting_credit": "Artwork: \"Pond in the Woods\" by Narcisse Virgile Diaz de la Pe\u00f1a (1862). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/95993",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "VUJksSnc4CI",
+      "scheduled_for": "2027-01-02T13:00:00+00:00"
     }
   ]
 }
