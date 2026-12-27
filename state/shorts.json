@@ -3210,6 +3210,56 @@
       "publish_at": "21:00",
       "video_id": "yuNx-Pvx0DI",
       "scheduled_for": "2027-01-07T02:00:00+00:00"
+    },
+    {
+      "kind": "pov",
+      "painting": 30361,
+      "track": "Prelude Op. 28 no. 17.mp3",
+      "links_to": "21bGzG3DH7Q",
+      "theme": "Rainy Study",
+      "title": "POV: library window, rain outside, deadline tomorrow | Ch (Entrance to the Port of Honfleur) #shorts",
+      "publish_date": "2027-01-03",
+      "slot": 0,
+      "publish_at": "07:00",
+      "video_id": "zNDlL6BsEig",
+      "scheduled_for": "2027-01-03T12:00:00+00:00"
+    },
+    {
+      "kind": "story",
+      "painting": 27764,
+      "track": "Prelude Op. 28 no. 6.mp3",
+      "links_to": "21bGzG3DH7Q",
+      "theme": "Rainy Study",
+      "title": "Approaching Storm by Eug\u00e8ne Louis Boudin, with Chopin (Approaching Storm, 1864) #shorts",
+      "publish_date": "2027-01-03",
+      "slot": 1,
+      "publish_at": "12:00",
+      "video_id": "8Itp3bq6xBQ",
+      "scheduled_for": "2027-01-03T17:00:00+00:00"
+    },
+    {
+      "kind": "moment",
+      "painting": 28560,
+      "track": "Nocturne B. 108 in C minor.mp3",
+      "links_to": "oxYMDpETvqA",
+      "theme": "Deep Sleep",
+      "title": "Chopin \u2013 Nocturne in C minor, B. 108, with The Bedroom #shorts",
+      "publish_date": "2027-01-03",
+      "slot": 2,
+      "publish_at": "16:00",
+      "video_id": "aghnhtKIobQ",
+      "scheduled_for": "2027-01-03T21:00:00+00:00"
+    },
+    {
+      "kind": "moment",
+      "painting": 16564,
+      "track": "Borodin_StringQuartetNo.2inDMajor/AlexanderBorodin-StringQuartetNo.2InDMajor-03-NocturneAndante.mp3",
+      "links_to": "oxYMDpETvqA",
+      "theme": "Deep Sleep",
+      "title": "Borodin \u2013 String Quartet No. 2 in D major, with Branch of the Seine near Giverny (Mist) #shorts",
+      "publish_date": "2027-01-03",
+      "slot": 3,
+      "publish_at": "21:00"
     }
   ]
 }
