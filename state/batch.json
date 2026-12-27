@@ -3260,30 +3260,6 @@
       "scheduled_for": "2027-01-03T01:00:00+00:00"
     },
     {
-      "publish_date": "2027-01-03",
-      "slot": 1,
-      "publish_at": "13:00",
-      "minutes": 120,
-      "theme": "Forest Wind",
-      "title": "Forest Wind | 2 Hours of Calm Classical Music for Reading & Unwinding \u00b7 Souvenir of the Environs\u2026 \u00b7 2",
-      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-03/1-120min-forest-wind",
-      "painting": 59002,
-      "painting_credit": "Artwork: \"Souvenir of the Environs of Lake Nemi\" by Jean Baptiste Camille Corot (1865). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/59002",
-      "thumbnail_variant": "B-detail"
-    },
-    {
-      "publish_date": "2027-01-03",
-      "slot": 2,
-      "publish_at": "20:00",
-      "minutes": 180,
-      "theme": "Deep Sleep",
-      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Violet and Silver (Whistler) \u00b7 2",
-      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-03/2-180min-deep-sleep",
-      "painting": 84088,
-      "painting_credit": "Artwork: \"Violet and Silver\u2014The Deep Sea\" by James McNeill Whistler (1893). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/84088",
-      "thumbnail_variant": "A-gallery"
-    },
-    {
       "publish_date": "2027-01-04",
       "slot": 0,
       "publish_at": "08:00",
@@ -3446,6 +3422,32 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "21bGzG3DH7Q",
       "scheduled_for": "2027-01-03T13:00:00+00:00"
+    },
+    {
+      "publish_date": "2027-01-03",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Forest Wind",
+      "title": "Forest Wind | 2 Hours of Calm Classical Music for Reading & Unwinding \u00b7 Landscape with the Ruins\u2026 \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-03/1-120min-forest-wind",
+      "painting": 60755,
+      "painting_credit": "Artwork: \"Landscape with the Ruins of the Castle of Egmond\" by Jacob van Ruisdael (1650\u201355). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/60755",
+      "thumbnail_variant": "B-detail"
+    },
+    {
+      "publish_date": "2027-01-03",
+      "slot": 2,
+      "publish_at": "20:00",
+      "minutes": 180,
+      "theme": "Deep Sleep",
+      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Nocturne (Whistler) \u00b7 7",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-03/2-180min-deep-sleep",
+      "painting": 56905,
+      "painting_credit": "Artwork: \"Nocturne: Blue and Gold\u2014Southampton Water\" by James McNeill Whistler (1872). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/56905",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "oxYMDpETvqA",
+      "scheduled_for": "2027-01-04T01:00:00+00:00"
     }
   ]
 }
