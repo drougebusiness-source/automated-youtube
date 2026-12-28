@@ -3401,18 +3401,6 @@
     },
     {
       "publish_date": "2027-01-03",
-      "slot": 1,
-      "publish_at": "13:00",
-      "minutes": 120,
-      "theme": "Forest Wind",
-      "title": "Forest Wind | 2 Hours of Calm Classical Music for Reading & Unwinding \u00b7 Landscape with the Ruins\u2026 \u00b7 2",
-      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-03/1-120min-forest-wind",
-      "painting": 60755,
-      "painting_credit": "Artwork: \"Landscape with the Ruins of the Castle of Egmond\" by Jacob van Ruisdael (1650\u201355). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/60755",
-      "thumbnail_variant": "B-detail"
-    },
-    {
-      "publish_date": "2027-01-03",
       "slot": 2,
       "publish_at": "20:00",
       "minutes": 180,
@@ -3424,18 +3412,6 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "oxYMDpETvqA",
       "scheduled_for": "2027-01-04T01:00:00+00:00"
-    },
-    {
-      "publish_date": "2027-01-04",
-      "slot": 1,
-      "publish_at": "13:00",
-      "minutes": 120,
-      "theme": "Rainy Study",
-      "title": "Rainy Study | 2 Hours of Calm Classical Piano for Studying & Focus \u00b7 Charing Cross Bridge, London \u00b7 3",
-      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-04/1-120min-rainy-study",
-      "painting": 16544,
-      "painting_credit": "Artwork: \"Charing Cross Bridge, London\" by Claude Monet (1901). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/16544",
-      "thumbnail_variant": "A-gallery"
     },
     {
       "publish_date": "2027-01-06",
@@ -3450,18 +3426,6 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "0Z_-3AJZ5lA",
       "scheduled_for": "2027-01-07T01:00:00+00:00"
-    },
-    {
-      "publish_date": "2027-01-07",
-      "slot": 0,
-      "publish_at": "08:00",
-      "minutes": 60,
-      "theme": "Rainy Study",
-      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Waterloo Bridge, Sunlight Effect \u00b7 3",
-      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-07/0-60min-rainy-study",
-      "painting": 20701,
-      "painting_credit": "Artwork: \"Waterloo Bridge, Sunlight Effect\" by Claude Monet (1903). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/20701",
-      "thumbnail_variant": "A-gallery"
     },
     {
       "publish_date": "2027-01-07",
@@ -3490,6 +3454,44 @@
       "thumbnail_variant": "B-detail",
       "video_id": "R1_E71pj6Z4",
       "scheduled_for": "2027-01-08T01:00:00+00:00"
+    },
+    {
+      "publish_date": "2027-01-03",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Forest Wind",
+      "title": "Forest Wind | 2 Hours of Calm Classical Music for Reading & Unwinding \u00b7 Souvenir of the Environs\u2026 \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-03/1-120min-forest-wind",
+      "painting": 59002,
+      "painting_credit": "Artwork: \"Souvenir of the Environs of Lake Nemi\" by Jean Baptiste Camille Corot (1865). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/59002",
+      "thumbnail_variant": "B-detail"
+    },
+    {
+      "publish_date": "2027-01-04",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 2 Hours of Calm Classical Piano for Studying & Focus \u00b7 Arrival of the Normandy Train\u2026 \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-04/1-120min-rainy-study",
+      "painting": 16571,
+      "painting_credit": "Artwork: \"Arrival of the Normandy Train, Gare Saint-Lazare\" by Claude Monet (1877). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/16571",
+      "thumbnail_variant": "A-gallery"
+    },
+    {
+      "publish_date": "2027-01-07",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Coming Squall \u00b7 Chopin",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-07/0-60min-rainy-study",
+      "painting": 185185,
+      "painting_credit": "Artwork: \"Coming Squall (Nahant Beach with a Summer Shower)\" by Thomas Doughty (1835). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/185185",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "Tn3RSuA2GK0",
+      "scheduled_for": "2027-01-07T13:00:00+00:00"
     }
   ]
 }
