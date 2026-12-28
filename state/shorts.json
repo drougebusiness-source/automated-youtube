@@ -3252,14 +3252,68 @@
     },
     {
       "kind": "moment",
-      "painting": 16564,
-      "track": "Borodin_StringQuartetNo.2inDMajor/AlexanderBorodin-StringQuartetNo.2InDMajor-03-NocturneAndante.mp3",
+      "painting": 64754,
+      "track": "Nocturne Op. 55 no. 1 in F minor.mp3",
       "links_to": "oxYMDpETvqA",
       "theme": "Deep Sleep",
-      "title": "Borodin \u2013 String Quartet No. 2 in D major, with Branch of the Seine near Giverny (Mist) #shorts",
+      "title": "Chopin \u2013 Nocturne in F minor, Op. 55 No. 1, with Moonrise #shorts",
       "publish_date": "2027-01-03",
       "slot": 3,
-      "publish_at": "21:00"
+      "publish_at": "21:00",
+      "video_id": "OZLQO23rErw",
+      "scheduled_for": "2027-01-04T02:00:00+00:00"
+    },
+    {
+      "kind": "pov",
+      "painting": 16544,
+      "track": "Prelude Op. 28 no. 7.mp3",
+      "links_to": "Tn3RSuA2GK0",
+      "theme": "Rainy Study",
+      "title": "POV: finals week, but the rain makes it okay | Chopin (Charing Cross Bridge, London) #shorts",
+      "publish_date": "2027-01-07",
+      "slot": 0,
+      "publish_at": "07:00",
+      "video_id": "eLDoXOe0Wcw",
+      "scheduled_for": "2027-01-07T12:00:00+00:00"
+    },
+    {
+      "kind": "story",
+      "painting": 20684,
+      "track": "Prelude Op. 28 no. 21.mp3",
+      "links_to": "Tn3RSuA2GK0",
+      "theme": "Rainy Study",
+      "title": "Paris Street; Rainy Day by Gustave Caillebotte, with Chopin (3) #shorts",
+      "publish_date": "2027-01-07",
+      "slot": 1,
+      "publish_at": "12:00",
+      "video_id": "RjWpXnZd4MU",
+      "scheduled_for": "2027-01-07T17:00:00+00:00"
+    },
+    {
+      "kind": "moment",
+      "painting": 95993,
+      "track": "Mozart_SymphonyNo.40inGMinor/WolfgangAmadeusMozart-SymphonyNo.40InGMinorK.550-02-Andante.mp3",
+      "links_to": "NhQzgNwT4Ak",
+      "theme": "Forest Wind",
+      "title": "Mozart \u2013 Symphony No. 40 in G minor, K. 550, with Pond in the Woods #shorts",
+      "publish_date": "2027-01-07",
+      "slot": 2,
+      "publish_at": "16:00",
+      "video_id": "fHNFfgJn-_Y",
+      "scheduled_for": "2027-01-07T21:00:00+00:00"
+    },
+    {
+      "kind": "moment",
+      "painting": 16564,
+      "track": "Borodin_StringQuartetNo.2inDMajor/AlexanderBorodin-StringQuartetNo.2InDMajor-03-NocturneAndante.mp3",
+      "links_to": "R1_E71pj6Z4",
+      "theme": "Deep Sleep",
+      "title": "Borodin \u2013 String Quartet No. 2 in D major, with Branch of the Seine near Giverny (Mist) #shorts",
+      "publish_date": "2027-01-07",
+      "slot": 3,
+      "publish_at": "21:00",
+      "video_id": "RtmWuRJ-y3U",
+      "scheduled_for": "2027-01-08T02:00:00+00:00"
     }
   ]
 }
