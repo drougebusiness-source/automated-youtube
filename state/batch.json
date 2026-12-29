@@ -3456,18 +3456,6 @@
       "scheduled_for": "2027-01-08T01:00:00+00:00"
     },
     {
-      "publish_date": "2027-01-03",
-      "slot": 1,
-      "publish_at": "13:00",
-      "minutes": 120,
-      "theme": "Forest Wind",
-      "title": "Forest Wind | 2 Hours of Calm Classical Music for Reading & Unwinding \u00b7 Souvenir of the Environs\u2026 \u00b7 2",
-      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-03/1-120min-forest-wind",
-      "painting": 59002,
-      "painting_credit": "Artwork: \"Souvenir of the Environs of Lake Nemi\" by Jean Baptiste Camille Corot (1865). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/59002",
-      "thumbnail_variant": "B-detail"
-    },
-    {
       "publish_date": "2027-01-04",
       "slot": 1,
       "publish_at": "13:00",
@@ -3492,6 +3480,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "Tn3RSuA2GK0",
       "scheduled_for": "2027-01-07T13:00:00+00:00"
+    },
+    {
+      "publish_date": "2027-01-03",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Forest Wind",
+      "title": "Forest Wind | 2 Hours of Calm Classical Music for Reading & Unwinding \u00b7 The Petite Creuse River",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-03/1-120min-forest-wind",
+      "painting": 81546,
+      "painting_credit": "Artwork: \"The Petite Creuse River\" by Claude Monet (1889). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/81546",
+      "thumbnail_variant": "B-detail",
+      "video_id": "67Th_lZGkMM",
+      "scheduled_for": "2027-01-03T18:00:00+00:00"
     }
   ]
 }
