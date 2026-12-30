@@ -3524,6 +3524,32 @@
       "thumbnail_variant": "B-detail",
       "video_id": "5Fl-w-ytgmQ",
       "scheduled_for": "2027-01-08T18:00:00+00:00"
+    },
+    {
+      "publish_date": "2027-01-08",
+      "slot": 2,
+      "publish_at": "20:00",
+      "minutes": 180,
+      "theme": "Deep Sleep",
+      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Violet and Silver (Whistler) \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-08/2-180min-deep-sleep",
+      "painting": 84088,
+      "painting_credit": "Artwork: \"Violet and Silver\u2014The Deep Sea\" by James McNeill Whistler (1893). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/84088",
+      "thumbnail_variant": "A-gallery"
+    },
+    {
+      "publish_date": "2027-01-09",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Paris Street; Rainy Day \u00b7 6",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-09/0-60min-rainy-study",
+      "painting": 20684,
+      "painting_credit": "Artwork: \"Paris Street; Rainy Day\" by Gustave Caillebotte (1877). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/20684",
+      "thumbnail_variant": "B-detail",
+      "video_id": "0wyp17YW2IE",
+      "scheduled_for": "2027-01-09T13:00:00+00:00"
     }
   ]
 }
