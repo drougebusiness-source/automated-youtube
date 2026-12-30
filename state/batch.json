@@ -3550,6 +3550,20 @@
       "thumbnail_variant": "B-detail",
       "video_id": "0wyp17YW2IE",
       "scheduled_for": "2027-01-09T13:00:00+00:00"
+    },
+    {
+      "publish_date": "2027-01-09",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Morning Light",
+      "title": "Morning Light | 2 Hours of Calm Classical Music for a Calm Morning",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-09/1-120min-morning-light",
+      "painting": 16439,
+      "painting_credit": "Artwork: \"Morning\" by Claude Joseph Vernet (1760). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/16439",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "49GD9qG-wPE",
+      "scheduled_for": "2027-01-09T18:00:00+00:00"
     }
   ]
 }
