@@ -3578,6 +3578,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "ywv_wDsgQUg",
       "scheduled_for": "2027-01-10T01:00:00+00:00"
+    },
+    {
+      "publish_date": "2027-01-10",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Forest Wind",
+      "title": "Forest Wind | 1 Hour of Calm Classical Music for Reading & Unwinding \u00b7 Catskill Mountains",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-10/0-60min-forest-wind",
+      "painting": 68388,
+      "painting_credit": "Artwork: \"Catskill Mountains\" by George Inness (1870). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/68388",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "wjhM3pqbDfY",
+      "scheduled_for": "2027-01-10T13:00:00+00:00"
     }
   ]
 }
