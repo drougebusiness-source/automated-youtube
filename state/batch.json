@@ -3597,18 +3597,6 @@
     },
     {
       "publish_date": "2027-01-11",
-      "slot": 0,
-      "publish_at": "08:00",
-      "minutes": 60,
-      "theme": "Rainy Study",
-      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Waterloo Bridge, Sunlight Effect \u00b7 2",
-      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-11/0-60min-rainy-study",
-      "painting": 20701,
-      "painting_credit": "Artwork: \"Waterloo Bridge, Sunlight Effect\" by Claude Monet (1903). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/20701",
-      "thumbnail_variant": "A-gallery"
-    },
-    {
-      "publish_date": "2027-01-11",
       "slot": 1,
       "publish_at": "13:00",
       "minutes": 120,
@@ -3634,18 +3622,6 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "kS5yTKEkZco",
       "scheduled_for": "2027-01-12T01:00:00+00:00"
-    },
-    {
-      "publish_date": "2027-01-12",
-      "slot": 0,
-      "publish_at": "08:00",
-      "minutes": 60,
-      "theme": "Morning Light",
-      "title": "Morning Light | 1 Hour of Calm Classical Music for a Calm Morning \u00b7 The Song of the Lark (Breton) \u00b7 2",
-      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-12/0-60min-morning-light",
-      "painting": 94841,
-      "painting_credit": "Artwork: \"The Song of the Lark\" by Jules Breton (1884). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/94841",
-      "thumbnail_variant": "A-gallery"
     },
     {
       "publish_date": "2027-01-12",
@@ -3712,6 +3688,32 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "FQQLcEBX-Sc",
       "scheduled_for": "2027-01-10T18:00:00+00:00"
+    },
+    {
+      "publish_date": "2027-01-11",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 1 Hour of Calm Classical Piano for Studying & Focus \u00b7 Entrance to the Port of Honfleur \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-11/0-60min-rainy-study",
+      "painting": 30361,
+      "painting_credit": "Artwork: \"Entrance to the Port of Honfleur\" by Johan Barthold Jongkind (1863\u201364). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/30361",
+      "thumbnail_variant": "A-gallery"
+    },
+    {
+      "publish_date": "2027-01-12",
+      "slot": 0,
+      "publish_at": "08:00",
+      "minutes": 60,
+      "theme": "Morning Light",
+      "title": "Morning Light | 1 Hour of Calm Classical Music for a Calm Morning \u00b7 Stacks of Wheat",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-12/0-60min-morning-light",
+      "painting": 64818,
+      "painting_credit": "Artwork: \"Stacks of Wheat (End of Summer)\" by Claude Monet (1890\u201391). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/64818",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "brMCgQeWf14",
+      "scheduled_for": "2027-01-12T13:00:00+00:00"
     }
   ]
 }
