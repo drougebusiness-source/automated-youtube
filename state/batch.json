@@ -3526,18 +3526,6 @@
       "scheduled_for": "2027-01-08T18:00:00+00:00"
     },
     {
-      "publish_date": "2027-01-08",
-      "slot": 2,
-      "publish_at": "20:00",
-      "minutes": 180,
-      "theme": "Deep Sleep",
-      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Violet and Silver (Whistler) \u00b7 2",
-      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-08/2-180min-deep-sleep",
-      "painting": 84088,
-      "painting_credit": "Artwork: \"Violet and Silver\u2014The Deep Sea\" by James McNeill Whistler (1893). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/84088",
-      "thumbnail_variant": "A-gallery"
-    },
-    {
       "publish_date": "2027-01-09",
       "slot": 0,
       "publish_at": "08:00",
@@ -3708,6 +3696,20 @@
       "painting": 185185,
       "painting_credit": "Artwork: \"Coming Squall (Nahant Beach with a Summer Shower)\" by Thomas Doughty (1835). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/185185",
       "thumbnail_variant": "A-gallery"
+    },
+    {
+      "publish_date": "2027-01-08",
+      "slot": 2,
+      "publish_at": "20:00",
+      "minutes": 180,
+      "theme": "Deep Sleep",
+      "title": "Deep Sleep | 3 Hours of Calm Classical Piano for Sleep & Deep Rest \u00b7 Branch of the Seine\u2026 \u00b7 9",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-08/2-180min-deep-sleep",
+      "painting": 16564,
+      "painting_credit": "Artwork: \"Branch of the Seine near Giverny (Mist)\" by Claude Monet (1897). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/16564",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "x6Sl555UDdU",
+      "scheduled_for": "2027-01-09T01:00:00+00:00"
     }
   ]
 }
