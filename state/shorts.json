@@ -3317,14 +3317,27 @@
     },
     {
       "kind": "pov",
-      "painting": 185185,
-      "track": "Prelude Op. 28 no. 24.mp3",
+      "painting": 20701,
+      "track": "Prelude Op. 28 no. 19.mp3",
       "links_to": "5Fl-w-ytgmQ",
       "theme": "Rainy Study",
-      "title": "POV: it's raining and you still have to  (Coming Squall (Nahant Beach with a Summer Shower)) #shorts",
+      "title": "POV: it's raining and you still have to study | Chopin (Waterloo Bridge, Sunlight Effect) #shorts",
       "publish_date": "2027-01-08",
       "slot": 0,
-      "publish_at": "07:00"
+      "publish_at": "07:00",
+      "video_id": "XWFhtaG_Z_4",
+      "scheduled_for": "2027-01-08T12:00:00+00:00"
+    },
+    {
+      "kind": "story",
+      "painting": 94841,
+      "track": "Bach_GoldbergVariations/JohannSebastianBach-13-GoldbergVariationsBwv.988-Variation12.CanonOnTheFourth.mp3",
+      "links_to": "bnu6uA2CLlg",
+      "theme": "Morning Light",
+      "title": "The Song of the Lark by Jules Breton, with Bach (The Song of the Lark) #shorts",
+      "publish_date": "2027-01-08",
+      "slot": 1,
+      "publish_at": "12:00"
     }
   ]
 }
