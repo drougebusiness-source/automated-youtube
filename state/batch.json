@@ -3625,18 +3625,6 @@
     },
     {
       "publish_date": "2027-01-12",
-      "slot": 1,
-      "publish_at": "13:00",
-      "minutes": 120,
-      "theme": "Rainy Study",
-      "title": "Rainy Study | 2 Hours of Calm Classical Piano for Studying & Focus \u00b7 Arrival of the Normandy Train\u2026 \u00b7 2",
-      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-12/1-120min-rainy-study",
-      "painting": 16571,
-      "painting_credit": "Artwork: \"Arrival of the Normandy Train, Gare Saint-Lazare\" by Claude Monet (1877). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/16571",
-      "thumbnail_variant": "A-gallery"
-    },
-    {
-      "publish_date": "2027-01-12",
       "slot": 2,
       "publish_at": "20:00",
       "minutes": 180,
@@ -3714,6 +3702,20 @@
       "thumbnail_variant": "A-gallery",
       "video_id": "brMCgQeWf14",
       "scheduled_for": "2027-01-12T13:00:00+00:00"
+    },
+    {
+      "publish_date": "2027-01-12",
+      "slot": 1,
+      "publish_at": "13:00",
+      "minutes": 120,
+      "theme": "Rainy Study",
+      "title": "Rainy Study | 2 Hours of Calm Classical Piano for Studying & Focus \u00b7 Paris Street; Rainy Day \u00b7 2",
+      "folder": "/home/runner/work/automated-youtube/automated-youtube/output/batch/2027-01-12/1-120min-rainy-study",
+      "painting": 20684,
+      "painting_credit": "Artwork: \"Paris Street; Rainy Day\" by Gustave Caillebotte (1877). Public domain (CC0), courtesy of the Art Institute of Chicago \u2014 https://www.artic.edu/artworks/20684",
+      "thumbnail_variant": "A-gallery",
+      "video_id": "24q4SuFT9MY",
+      "scheduled_for": "2027-01-12T18:00:00+00:00"
     }
   ]
 }
